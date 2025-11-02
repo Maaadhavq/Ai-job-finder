@@ -1,0 +1,5 @@
+{
+  "name": "AI Job Hunter",
+  "description": "An application that finds job and internship opportunities based on your uploaded resume and preferred cities. It leverages AI to match your profile with relevant roles.",
+  "requestFramePermissions": []
+}
